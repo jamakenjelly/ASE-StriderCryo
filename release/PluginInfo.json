@@ -1,0 +1,6 @@
+{
+  "FullName": "StriderCryo",
+  "Description": "Adds a /podstrider command that puts a tamed, allow-listed dino (default: Tek Strider) into an empty cryopod the player ALREADY owns - one is never created, and if they have none the command refuses. Builds the same 'Dino' FCustomItemData payload ArkShop's cryopod code builds in production, minus the MissionTemporary flag so the pod is handed back empty and reusable after the dino is deployed. Bypasses CanCryo/BPCanCryo entirely. Targets by ray-cylinder against the dino's full body axis so large creatures can be aimed at anywhere, not just at their feet. Also contains a GlobalCryoTuning section that shortens the server-wide ~300s Buff_CryoCooldown (confirmed working; its CryoCooldownBaseDuration sub-option is inert and cannot work - see the design doc).",
+  "Version": 2.0,
+  "MinApiVersion": 3.56
+}

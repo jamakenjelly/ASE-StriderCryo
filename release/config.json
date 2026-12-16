@@ -1,0 +1,33 @@
+{
+    "StriderCryo": {
+        "Enabled": true,
+        "Command": "/pod",
+        "RequireTamed": true,
+        "LogDecisions": true,
+        "Range": 3000.0,
+        "LookConeDegrees": 25.0,
+        "CooldownSeconds": 5,
+        "AimRadius": 2400.0,
+        "EquipAfterCapture": true,
+        "Sender": "SERVER",
+        "EmptyCryopodClass": "Blueprint'/Game/Extinction/CoreBlueprints/Weapons/PrimalItem_WeaponEmptyCryopod.PrimalItem_WeaponEmptyCryopod'",
+        "AllowedDinoClasses": [
+            "Blueprint'/Game/Genesis2/Dinos/TekStrider/TekStrider_Character_BP.TekStrider_Character_BP'"
+        ],
+        "Messages": {
+            "NoTarget": "You must be looking at a tamed dino.",
+            "NotAllowed": "That dino is not on the podding allow-list.",
+            "NotTamed": "That dino is not tamed.",
+            "NoPod": "You need an empty cryopod in your inventory.",
+            "Cooldown": "You must wait before trying that again.",
+            "Failed": "Capture failed - the dino was not moved into a pod.",
+            "Success": "<RichColor Color=\"0, 1, 0, 1\">{0} cryoed</>"
+        }
+    },
+
+    "GlobalCryoTuning": {
+        "CryoCooldown": 100,
+        "CryoCooldownBaseDuration": 150,
+        "CryoCooldownBuffClass": "Blueprint'/Game/Extinction/CoreBlueprints/Buffs/Buff_CryoCooldown.Buff_CryoCooldown'"
+    }
+}
